@@ -1,0 +1,8 @@
+numpy
+torch
+torchvision
+opencv-python
+scikit-learn
+tqdm
+streamlit
+matplotlib
